@@ -18,7 +18,9 @@
 <meta property="og:description" content="대구 중고주방 매입과 식당 정리, 린나이 튀김기 및 업소용 주방장비 무료 사진견적 안내">
 <meta property="og:url" content="https://thusedkitchen-ux.github.io/daegu.html">
 <meta property="og:image" content="https://thusedkitchen-ux.github.io/file_000000004c5892119b4c3b078849989c.png">
-<meta property="og:image:alt" content="린나이 업소용 튀김기를 점검하는 작업현장 연출 이미지">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1536">
+<meta property="og:image:alt" content="린나이 업소용 튀김기 점검 작업현장 연출 이미지">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="치킨집을 운영하면서 장만했던 린나이 튀김기 대구 중고주방 매입 알아봤어요">
@@ -53,14 +55,16 @@
       "@id":"https://thusedkitchen-ux.github.io/daegu.html#webpage",
       "url":"https://thusedkitchen-ux.github.io/daegu.html",
       "name":"치킨집을 운영하면서 장만했던 린나이 튀김기 대구 중고주방 매입 알아봤어요",
-      "description":"대구 중고주방 매입 기준과 린나이 튀김기 및 업소용 주방장비 무료 사진견적 안내",
+      "description":"대구 중고주방 매입 기준과 업소용 주방장비 무료 사진견적 안내",
       "inLanguage":"ko-KR",
       "isPartOf":{
         "@id":"https://thusedkitchen-ux.github.io/#website"
       },
       "primaryImageOfPage":{
         "@type":"ImageObject",
-        "url":"https://thusedkitchen-ux.github.io/file_000000004c5892119b4c3b078849989c.png"
+        "url":"https://thusedkitchen-ux.github.io/file_000000004c5892119b4c3b078849989c.png",
+        "width":1024,
+        "height":1536
       },
       "mainEntity":{
         "@id":"https://thusedkitchen-ux.github.io/daegu.html#service"
@@ -88,7 +92,7 @@
 :root{
   --navy:#102b49;
   --blue:#175b9a;
-  --orange:#ed6900;
+  --orange:#c65300;
   --ink:#20262c;
   --line:#dce3e9;
   --light:#f3f7fb;
@@ -132,28 +136,8 @@ a:focus-visible{
 }
 
 .hero{
-  padding:18px 0 20px;
+  padding:10px 0 14px;
   background:#fff;
-}
-
-.hero h1{
-  margin:0 0 12px;
-  padding:0 15px;
-  color:var(--navy);
-  font-size:clamp(22px,5.9vw,32px);
-  font-weight:800;
-  line-height:1.45;
-  letter-spacing:-.8px;
-  text-align:center;
-}
-
-.region{
-  margin:0 12px 14px;
-  color:#34475b;
-  font-size:13px;
-  font-weight:700;
-  line-height:1.7;
-  text-align:center;
 }
 
 .hero-photo{
@@ -161,9 +145,9 @@ a:focus-visible{
   isolation:isolate;
   width:94%;
   margin:0 auto;
-  padding:0;
   overflow:hidden;
   border-radius:5px;
+  background:#34404a;
 }
 
 .hero-photo img{
@@ -177,51 +161,78 @@ a:focus-visible{
 .hero-photo::after{
   content:"";
   position:absolute;
-  left:0;
-  right:0;
-  bottom:0;
-  height:25%;
-  background:linear-gradient(
-    to top,
-    rgba(0,0,0,.65),
-    transparent
-  );
+  inset:0;
   z-index:1;
+  background:linear-gradient(
+    to bottom,
+    rgba(0,0,0,.82) 0%,
+    rgba(0,0,0,.72) 23%,
+    rgba(0,0,0,.30) 38%,
+    transparent 60%
+  );
   pointer-events:none;
 }
 
-.photo-caption{
+.hero-text{
   position:absolute;
+  top:0;
   left:0;
   right:0;
-  bottom:18px;
   z-index:2;
-  margin:0;
-  padding:0 5px;
-  border:0;
-  background:transparent;
-  color:#fff;
-  font-size:clamp(12px,3.9vw,22px);
-  font-weight:800;
-  line-height:1.5;
-  letter-spacing:-.5px;
+  padding:18px 12px 0;
   text-align:center;
-  white-space:nowrap;
+  background:transparent;
+  border:0;
+}
+
+.hero h1{
+  margin:0;
+  padding:0;
+  color:#fff;
+  font-size:clamp(22px,6.2vw,38px);
+  font-weight:900;
+  line-height:1.45;
+  letter-spacing:-.8px;
+  text-align:center;
+  text-shadow:0 2px 4px rgba(0,0,0,.85);
+}
+
+.region{
+  margin:10px 0 0;
+  padding:0;
+  color:#fff;
+  font-size:clamp(12px,3.5vw,18px);
+  font-weight:700;
+  line-height:1.7;
+  text-align:center;
   text-shadow:0 1px 4px #000;
 }
 
 .quote-button{
   display:block;
   width:94%;
-  margin:10px auto 0;
-  padding:13px 10px;
+  margin:9px auto 0;
+  padding:11px 8px;
   background:var(--orange);
   color:#fff;
   border-radius:5px;
-  font-size:19px;
-  font-weight:800;
-  line-height:1.5;
   text-align:center;
+}
+
+.quote-title{
+  display:block;
+  font-size:20px;
+  font-weight:900;
+  line-height:1.45;
+}
+
+.quote-subtitle{
+  display:block;
+  margin-top:3px;
+  font-size:clamp(11px,3.3vw,15px);
+  font-weight:700;
+  line-height:1.5;
+  letter-spacing:-.3px;
 }
 
 .article{
@@ -343,12 +354,8 @@ a:focus-visible{
 }
 
 @media(min-width:600px){
-  .hero{
-    padding-top:25px;
-  }
-
-  .region{
-    font-size:15px;
+  .hero-text{
+    padding:30px 24px 0;
   }
 
   .article,
@@ -361,19 +368,25 @@ a:focus-visible{
   .answer{
     font-size:16px;
   }
+
+  .quote-title{
+    font-size:23px;
+  }
 }
 
 @media(max-width:360px){
+  .hero-text{
+    padding:14px 9px 0;
+  }
+
   .hero h1{
     font-size:21px;
+    letter-spacing:-.9px;
   }
 
   .region{
     font-size:12px;
-  }
-
-  .photo-caption{
-    font-size:12px;
+    margin-top:8px;
   }
 }
 </style>
@@ -387,14 +400,7 @@ a:focus-visible{
 
 <section class="hero">
 
-<h1>치킨집을 운영하면서 장만했던 린나이 튀김기 대구 중고주방 매입 알아봤어요</h1>
-
-<p class="region">
-중구 · 동구 · 서구 · 남구 · 북구<br>
-수성구 · 달서구 · 달성군 · 군위군
-</p>
-
-<figure class="hero-photo">
+<div class="hero-photo">
 
 <img
 src="file_000000004c5892119b4c3b078849989c.png"
@@ -404,15 +410,30 @@ height="1536"
 fetchpriority="high"
 decoding="async">
 
-<figcaption class="photo-caption">
-대구 식당폐업 철거 정리 전문업체
-</figcaption>
+<div class="hero-text">
 
-</figure>
+<h1>치킨집을 운영하면서 장만했던 린나이 튀김기 대구 중고주방 매입 알아봤어요</h1>
+
+<p class="region">
+중구 · 동구 · 서구 · 남구 · 북구<br>
+수성구 · 달서구 · 달성군 · 군위군
+</p>
+
+</div>
+
+</div>
 
 <a class="quote-button"
 href="https://thusedkitchen-ux.github.io/#quote">
+
+<span class="quote-title">
 무료견적 보기
+</span>
+
+<span class="quote-subtitle">
+대구 식당폐업 철거 정리 전문업체
+</span>
+
 </a>
 
 </section>
@@ -425,11 +446,11 @@ href="https://thusedkitchen-ux.github.io/#quote">
 </p>
 
 <p>
-치킨집을 처음 시작할 때 장만했던 튀김기와 냉장고를 정리하려면 아까운 마음부터 들기 마련입니다. 매일 손질하고 관리했던 주방장비라면 더욱 그렇겠지요.
+치킨집을 처음 시작하면서 장만했던 튀김기와 냉장고를 정리하려면 아까운 마음부터 들기 마련입니다. 매일 닦고 관리했던 주방장비라면 더욱 그렇겠지요.
 </p>
 
 <p>
-대구 달서구에서 음식점 정리를 준비하고 계신다면 아직 사용할 수 있는 장비를 무조건 처분하기보다 중고주방 매입 가능 여부부터 알아보시기 바랍니다.
+대구 달서구에서 음식점 정리를 준비하고 계신다면 아직 사용할 수 있는 장비의 중고 가치부터 확인해보시기 바랍니다.
 </p>
 
 <h3>식당 중고주방 매입품목</h3>
@@ -461,17 +482,17 @@ href="https://thusedkitchen-ux.github.io/#quote">
 <h3>중고주방 매입 기준</h3>
 
 <p>
-주방기기와 주방기구는 <strong>구입 후 5년 이내 제품</strong>을 매입 대상으로 검토합니다. 제조사와 모델명, 작동 상태에 따라 매입 가능 여부와 견적은 달라질 수 있습니다.
+주방기기와 주방기구는 <strong>구입 후 5년 이내 제품</strong>을 매입 대상으로 검토합니다. 제조사, 모델명, 작동 상태에 따라 견적은 달라질 수 있습니다.
 </p>
 
 <h3>대구 식당폐업 및 철거 정리</h3>
 
 <p>
-식당철거 일정을 결정하기 전에 매입 가능한 장비부터 확인하는 것이 좋습니다. 주방 전체 사진과 개별 제품 사진을 준비하시면 무료 사진견적 상담을 받으실 수 있습니다.
+식당철거 일정을 결정하기 전에 매입 가능한 주방장비부터 확인해보세요. 주방 전체 사진과 개별 제품 사진을 준비하시면 무료 사진견적 상담이 가능합니다.
 </p>
 
 <p>
-가스와 전기에 연결된 주방장비는 직접 분리하지 마시고 전문 작업자를 통해 안전하게 처리하시기 바랍니다.
+가스와 전기에 연결된 조리장비는 전문 작업자를 통해 안전하게 분리하시기 바랍니다.
 </p>
 
 </article>
@@ -487,7 +508,7 @@ Q. 린나이 튀김기만 매입할 수 있나요?
 </p>
 
 <p class="answer">
-제품의 구입년도와 작동 상태에 따라 단일 품목도 매입 상담이 가능합니다.
+구입년도와 작동 상태에 따라 단일 품목도 매입 상담이 가능합니다.
 </p>
 
 </div>
@@ -499,7 +520,7 @@ Q. 식당 정리 전에 견적을 받을 수 있나요?
 </p>
 
 <p class="answer">
-네. 영업 중에도 제품 사진과 정리 예정일을 알려주시면 무료 사진견적 상담이 가능합니다.
+영업 중에도 제품 사진과 정리 예정일을 알려주시면 무료 사진견적 상담이 가능합니다.
 </p>
 
 </div>
@@ -537,7 +558,9 @@ style="color:#175b9a;font-weight:800;text-decoration:underline;">
 
 <p>
 전화 :
-<a href="tel:01088775951">010-8877-5951</a>
+<a href="tel:01088775951">
+010-8877-5951
+</a>
 </p>
 
 </footer>
@@ -546,3 +569,6 @@ style="color:#175b9a;font-weight:800;text-decoration:underline;">
 
 </body>
 </html>
+
+
+  
