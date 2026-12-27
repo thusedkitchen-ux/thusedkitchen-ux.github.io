@@ -1,16 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+
 <channel>
 
 <title>TH중고주방나라</title>
 
 <link>https://thusedkitchen-ux.github.io/</link>
 
-<description>식당폐업 중고주방기기 주방기구 업소용 냉장고 주방용품 매입 및 일괄정리 무료견적 공식 안내</description>
+<description>식당폐업 중고주방기기 주방기구 업소용 냉장고 주방용품 매입 및 음식점 철거 원상복구 일괄정리 무료견적 공식 안내</description>
 
 <language>ko-KR</language>
 
-<atom:link href="https://thusedkitchen-ux.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://thusedkitchen-ux.github.io/rss.xml"
+           rel="self"
+           type="application/rss+xml"/>
 
 <item>
 
@@ -28,27 +32,33 @@
 
 <h2>업소용 중고 냉장장비 매입</h2>
 
-<p>업소용 냉장고, 냉동고, 테이블냉장고, 반찬냉장고, 육수냉장고 및 식재료 보관 장비의 매입 가능 여부를 확인합니다.</p>
+<p>에버젠, 우성, 스타리온, 라셀르, 유니크대성의 45박스, 30박스, 25박스 간냉식 및 직냉식 냉장고와 냉동고의 매입 가능 여부를 확인합니다.</p>
 
-<h2>업소용 조리기기 매입</h2>
+<p>900mm, 1200mm, 1500mm, 1800mm 테이블냉장고, 반찬냉장고, 육수냉장고, 숙성냉장고 및 식재료 보관 장비를 상담합니다.</p>
 
-<p>가스레인지, 낮은렌지, 튀김기, 오븐, 면렌지, 식기세척기 및 업소용 조리장비의 제조연도와 작동 상태를 확인하여 상담합니다.</p>
+<h2>업소용 조리기기 및 세척장비 매입</h2>
+
+<p>가스튀김기, 전기튀김기, 업소용 오븐, 전기밥솥, 온장고, 도어형 식기세척기, 초음파세척기 및 식기살균건조기의 구입년도와 작동 상태를 확인합니다.</p>
 
 <h2>중고주방기구 및 주방용품</h2>
 
-<p>스테인리스 작업대, 싱크대, 선반, 배식대 및 각종 업소용 주방기구의 매입 가능 품목을 확인합니다.</p>
+<p>스테인리스 작업대, 1조·2조·3조 싱크대, 다단선반, 벽선반, 배식대 및 식기건조대의 매입 가능 여부를 확인합니다.</p>
 
 <h2>음식점 홀 비품 및 집기 정리</h2>
 
-<p>식당 테이블과 의자 등 홀에서 사용하던 비품은 제품 상태와 현장 조건에 따라 정리 가능 여부를 상담합니다.</p>
+<p>식당 테이블과 의자 등 홀에서 사용하던 비품은 주방장비 매입과 구분하여 정리 가능 여부를 상담합니다.</p>
 
 <h2>중고주방기기 매입 기준</h2>
 
-<p>주방기기와 주방기구는 현재 연도 기준 5년 이내 제품을 매입 대상으로 합니다. 제조연도, 구입 시기, 작동 상태 및 관리 상태에 따라 실제 매입 여부와 견적이 달라질 수 있습니다.</p>
+<p>구입 후 5년 이내 주방기기와 주방기구를 매입 대상으로 합니다. 구입년도, 모델명, 작동 상태 및 관리 상태에 따라 실제 매입 여부와 견적이 달라질 수 있습니다.</p>
+
+<p>구입 후 5년이 지난 제품은 매입 대상에서 제외합니다.</p>
 
 <h2>식당폐업 및 주방장비 일괄정리</h2>
 
 <p>음식점 영업 종료일과 임대차 계약 종료일을 고려하여 매입 대상 품목을 확인하고 장비 반출 및 정리 일정을 협의합니다.</p>
+
+<p>간택기, 후드, 덕트 및 건물 고정시설은 매입 대상과 구분하여 철거 범위를 상담합니다.</p>
 
 <h2>무료 사진견적 신청 방법</h2>
 
@@ -60,13 +70,15 @@
 <p>6. 폐업 예정일</p>
 <p>7. 연락 가능한 전화번호</p>
 
-<h2>지역별 중고주방기기 매입 상담</h2>
+<h2>지역별 중고주방 매입 홈페이지</h2>
 
-<p>대구 경산 현풍 구미 김천 안동 포항 경주 부산 울산 창원 김해 양산 진주 사천 거제 통영 대전 지역의 식당폐업 및 중고주방기기 매입 상담을 안내합니다.</p>
+<p>대구, 경산, 진주, 경주, 사천, 거제, 통영, 울산, 부산, 창원, 김해, 양산, 구미, 김천 지역별 홈페이지를 안내합니다.</p>
 
 <h2>식당철거 및 폐업지원금 안내</h2>
 
-<p>중고주방기기 매입과 음식점 철거 및 원상복구는 별개의 절차입니다. 소상공인 희망리턴패키지 점포철거비 지원사업은 해당 연도의 공식 공고와 신청 자격을 확인하시기 바랍니다.</p>
+<p>중고주방기기 매입과 음식점 철거 및 원상복구는 별개의 절차입니다. 소상공인 희망리턴패키지 점포철거비 지원사업은 철거 작업 전에 공식 공고와 신청 자격을 확인하시기 바랍니다.</p>
+
+<p><a href="https://www.sbiz24.kr/">소상공인24 공식 홈페이지</a></p>
 
 <h2>TH중고주방나라 무료견적 상담</h2>
 
@@ -82,5 +94,316 @@
 
 </item>
 
+<item>
+
+<title>대구 중고주방 매입 음식점 주방기기 철거 정리 안내</title>
+
+<link>https://thusedkitchen-ux.github.io/daegu.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/daegu.html</guid>
+
+<description><![CDATA[
+
+<p>대구에서 음식점 운영을 마무리하면서 남아 있는 업소용 냉장고와 조리장비, 식기세척기 및 스테인리스 주방기구를 정리하는 방법을 안내합니다.</p>
+
+<p>45박스 냉장고, 테이블냉장고, 반찬냉장고, 싱크대, 작업대 등 구입 후 5년 이내 제품의 매입 가능 여부를 확인합니다.</p>
+
+<p>대구 중고주방 매입, 대구 중고주방기기 매입, 대구 식당폐업 및 식당철거 상담 시 장비 반출과 시설 원상복구 범위를 구분하여 견적을 안내합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/daegu.html">대구 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>경산 중고주방 매입 업소용 주방장비 일괄정리 안내</title>
+
+<link>https://thusedkitchen-ux.github.io/gyeongsan.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/gyeongsan.html</guid>
+
+<description><![CDATA[
+
+<p>경산 음식점에서 사용하던 냉장냉동고, 식기세척기, 조리장비 및 주방기구의 구입년도와 관리 상태를 확인하는 매입 상담 안내입니다.</p>
+
+<p>업소용 냉장장비와 스테인리스 작업대, 싱크대, 선반 등 재사용 가능한 제품을 구분하여 일괄 매입 가능 여부를 검토합니다.</p>
+
+<p>경산 중고주방 매입과 식당폐업 정리 과정에서 매입 대상 장비와 별도 철거 시설을 구분하고 반출 일정을 협의합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/gyeongsan.html">경산 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>진주 중고주방 매입 음식점 장비 처분 및 철거 상담</title>
+
+<link>https://thusedkitchen-ux.github.io/jinju.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/jinju.html</guid>
+
+<description><![CDATA[
+
+<p>진주 음식점의 영업 종료일과 점포 인도 일정을 고려하여 주방장비 매입과 철거 정리 절차를 안내합니다.</p>
+
+<p>업소용 냉장고, 냉동고, 육수냉장고, 식기세척기, 튀김기, 작업대 및 싱크대 등 구입 후 5년 이내 제품을 기준으로 상담합니다.</p>
+
+<p>진주 중고주방기기 매입과 주방기구 정리, 식당철거 및 원상복구에 필요한 현장 조건을 확인합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/jinju.html">진주 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>경주 중고주방 매입 식당 주방기기 및 주방기구 정리</title>
+
+<link>https://thusedkitchen-ux.github.io/gyeongju.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/gyeongju.html</guid>
+
+<description><![CDATA[
+
+<p>경주 음식점에서 사용하던 업소용 냉장장비와 조리기기, 식기세척장비 및 스테인리스 주방기구 매입 상담을 안내합니다.</p>
+
+<p>제품별 제조사와 모델명, 구입년도, 정상 작동 여부를 확인하여 매입 가능한 장비와 철거 정리 대상을 구분합니다.</p>
+
+<p>경주 중고주방 매입, 경주 식당폐업, 경주 식당철거를 준비하는 과정에서 장비 사진과 매장 위치를 통한 무료견적 상담을 이용할 수 있습니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/gyeongju.html">경주 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>사천 중고주방 매입 업소용 냉장고 주방장비 일괄정리</title>
+
+<link>https://thusedkitchen-ux.github.io/sacheon.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/sacheon.html</guid>
+
+<description><![CDATA[
+
+<p>사천 음식점 주방에서 사용하던 45박스, 30박스, 25박스 업소용 냉장고와 냉동고의 매입 조건을 안내합니다.</p>
+
+<p>테이블냉장고, 반찬냉장고, 식기세척기, 싱크대, 작업대 및 다단선반 등 주방장비의 구입년도와 관리 상태를 확인합니다.</p>
+
+<p>사천 중고주방 매입과 음식점 철거 정리 시 대형 장비의 반출 동선과 시설 철거 범위를 함께 검토합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/sacheon.html">사천 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>거제 중고주방 매입 음식점 주방시설 철거 정리 안내</title>
+
+<link>https://thusedkitchen-ux.github.io/geoje.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/geoje.html</guid>
+
+<description><![CDATA[
+
+<p>거제 음식점의 주방장비 처분과 점포 정리를 준비하는 사장님들을 위한 중고주방 매입 상담 안내입니다.</p>
+
+<p>업소용 냉장냉동고, 제빙기, 식기세척기, 튀김기, 반찬냉장고 및 스테인리스 주방기구의 매입 가능 여부를 확인합니다.</p>
+
+<p>거제 식당폐업과 식당철거 상담 시 재사용 가능한 장비의 매입금액과 고정시설 철거비용을 구분하여 확인합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/geoje.html">거제 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>통영 중고주방 매입 업소용 주방기기 처분 및 정리</title>
+
+<link>https://thusedkitchen-ux.github.io/tongyeong.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/tongyeong.html</guid>
+
+<description><![CDATA[
+
+<p>통영 음식점에서 사용하던 식재료 보관용 냉장고와 냉동고, 테이블냉장고, 식기세척기 및 주방기구의 매입 상담을 안내합니다.</p>
+
+<p>냉각 성능과 제품 내부의 부식 여부, 구입년도 및 관리 상태를 확인하여 제품별 매입 조건을 검토합니다.</p>
+
+<p>통영 중고주방기기 매입과 식당폐업 정리 과정에서 장비 이동 통로와 차량 진입 환경을 확인하고 작업 일정을 협의합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/tongyeong.html">통영 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>울산 중고주방 매입 식당 주방장비 철거 및 반출 안내</title>
+
+<link>https://thusedkitchen-ux.github.io/ulsan.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/ulsan.html</guid>
+
+<description><![CDATA[
+
+<p>울산 음식점에서 사용하던 대형 냉장장비와 업소용 조리기기, 식기세척기 및 주방용품을 정리하는 절차를 안내합니다.</p>
+
+<p>우성, 스타리온, 라셀르, 유니크대성, 에버젠 등 제조사별 냉장고의 모델명과 구입년도, 작동 상태를 확인합니다.</p>
+
+<p>울산 중고주방 매입과 울산 식당철거 상담 시 구입 후 5년 이내 장비의 매입 가능 여부와 별도 시설 철거 범위를 검토합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/ulsan.html">울산 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>부산 중고주방 매입 음식점 주방기기 일괄처분 안내</title>
+
+<link>https://thusedkitchen-ux.github.io/busan.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/busan.html</guid>
+
+<description><![CDATA[
+
+<p>부산 음식점 운영을 마무리하면서 주방에 남아 있는 냉장고와 냉동고, 조리장비 및 스테인리스 주방기구의 매입 조건을 안내합니다.</p>
+
+<p>45박스 냉장고, 테이블냉장고, 육수냉장고, 식기세척기, 제빙기, 싱크대 및 작업대의 구입년도와 정상 작동 여부를 확인합니다.</p>
+
+<p>부산 중고주방 매입, 부산 중고주방기기 매입, 부산 식당폐업 및 식당철거에 필요한 무료 사진견적 상담을 안내합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/busan.html">부산 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>창원 중고주방 매입 음식점 주방시설 정리 상담</title>
+
+<link>https://thusedkitchen-ux.github.io/changwon.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/changwon.html</guid>
+
+<description><![CDATA[
+
+<p>창원 음식점의 주방기기 매입과 장비 반출을 준비하면서 확인해야 하는 제품별 매입 조건을 안내합니다.</p>
+
+<p>대형 업소용 냉장고, 반찬냉장고, 테이블냉동고, 식기세척기, 온장고, 작업대 및 싱크대 등을 상담합니다.</p>
+
+<p>창원 중고주방기구 매입과 식당시설 정리 과정에서 매입 대상 장비와 후드, 덕트, 간택기 등 별도 철거 시설을 구분합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/changwon.html">창원 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>김해 중고주방 매입 업소용 주방장비 처분 안내</title>
+
+<link>https://thusedkitchen-ux.github.io/gimhae.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/gimhae.html</guid>
+
+<description><![CDATA[
+
+<p>김해 음식점에서 사용하던 주방장비를 처분하기 전에 제조사와 구입년도, 제품 상태 및 매입 기준을 확인하는 방법을 안내합니다.</p>
+
+<p>냉장냉동고, 식기세척기, 업소용 튀김기, 음료수냉장고, 제빙기 및 스테인리스 주방기구의 매입 가능 여부를 상담합니다.</p>
+
+<p>김해 중고주방 매입과 식당폐업 정리 시 임대차 계약 종료일에 맞춰 장비 반출 및 시설 철거 일정을 협의합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/gimhae.html">김해 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>양산 중고주방 매입 음식점 주방기기 철거 정리 안내</title>
+
+<link>https://thusedkitchen-ux.github.io/yangsan.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/yangsan.html</guid>
+
+<description><![CDATA[
+
+<p>양산 음식점의 주방기기와 주방기구를 일괄 정리하기 위한 매입 기준 및 사진견적 절차를 안내합니다.</p>
+
+<p>업소용 냉장고, 냉동고, 테이블냉장고, 육수냉장고, 식기세척기, 작업대 및 다단선반 등 제품별 상태를 확인합니다.</p>
+
+<p>양산 중고주방 매입과 양산 식당철거 상담 시 주방 구조, 출입문 폭, 장비 이동 통로 및 원상복구 범위를 검토합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/yangsan.html">양산 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>넓은 음식점 주방을 비워야 하는데 구미 중고주방 매입과 시설 철거 어떻게 준비할까요</title>
+
+<link>https://thusedkitchen-ux.github.io/gumi.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/gumi.html</guid>
+
+<description><![CDATA[
+
+<p>넓은 음식점 주방을 정리할 때는 장비의 수량과 설치 위치, 반출 순서 및 고정시설 철거 범위를 미리 확인해야 합니다.</p>
+
+<p>45박스, 30박스, 25박스 냉장냉동고와 테이블냉장고, 식기세척기, 조리장비, 싱크대, 작업대 및 선반의 매입 조건을 검토합니다.</p>
+
+<p>구미 중고주방 매입, 구미 중고주방기기 매입 및 구미 식당철거 상담 시 매입금액과 시설 철거비용을 구분하여 확인합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/gumi.html">구미 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
+<item>
+
+<title>구입할 때 비용이 많이 들었던 간냉식 냉장고 2대 김천 중고주방 매입으로 정리하려고요</title>
+
+<link>https://thusedkitchen-ux.github.io/gimcheon.html</link>
+
+<guid isPermaLink="true">https://thusedkitchen-ux.github.io/gimcheon.html</guid>
+
+<description><![CDATA[
+
+<p>에버젠 업소용 간냉식 냉장고 2대를 정리할 때 확인해야 하는 제품별 매입 기준과 반출 절차를 안내합니다.</p>
+
+<p>간냉식 냉장고와 직냉식 냉장고의 냉각 방식 차이, 냉기 순환팬, 설정온도 유지 여부, 도어 고무패킹 및 내부 관리 상태를 확인합니다.</p>
+
+<p>45박스, 30박스, 25박스 냉장냉동고와 테이블냉장고, 식기세척기, 싱크대, 작업대 등 구입 후 5년 이내 주방기기와 주방기구의 매입 가능 여부를 상담합니다.</p>
+
+<p>김천 중고주방 매입과 김천 식당폐업 및 식당철거를 준비하면서 대형 냉장고의 반출 동선과 고정시설 철거 범위를 구분하여 확인합니다.</p>
+
+<p><a href="https://thusedkitchen-ux.github.io/gimcheon.html">김천 중고주방 홈페이지</a></p>
+
+]]></description>
+
+</item>
+
 </channel>
+
 </rss>
