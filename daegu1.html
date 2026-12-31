@@ -10,7 +10,6 @@
 <meta name="description" content="대구 식당 폐업 중고주방기기 중고주방용품 홀중고비품 일괄매입 전문 TH중고주방나라. 업소용 냉장고 식기세척기 조리장비 주방기구 매입 및 식당 철거 정리 무료 사진견적 안내.">
 
 <link rel="canonical" href="https://thusedkitchen-ux.github.io/daegu1.html">
-
 <link rel="icon" type="image/x-icon" href="https://thusedkitchen-ux.github.io/favicon.ico">
 
 <meta property="og:type" content="website">
@@ -160,7 +159,7 @@ summary:focus-visible{
 }
 
 .hero{
-  padding:10px 0 15px;
+  padding:10px 0 4px;
 }
 
 .hero-photo{
@@ -190,16 +189,17 @@ summary:focus-visible{
     to bottom,
     rgba(0,0,0,.38) 0%,
     rgba(0,0,0,.79) 12%,
-    rgba(0,0,0,.73) 36%,
-    rgba(0,0,0,.35) 53%,
-    transparent 72%
+    rgba(0,0,0,.75) 36%,
+    rgba(0,0,0,.55) 49%,
+    rgba(0,0,0,.20) 62%,
+    transparent 75%
   );
   pointer-events:none;
 }
 
 .hero-text{
   position:absolute;
-  top:9%;
+  top:8%;
   left:0;
   right:0;
   z-index:2;
@@ -210,11 +210,32 @@ summary:focus-visible{
 .hero h1{
   margin:0;
   color:#fff;
-  font-size:clamp(22px,6.1vw,38px);
+  font-size:clamp(21px,6.1vw,38px);
   font-weight:900;
   line-height:1.45;
   letter-spacing:-.8px;
   text-shadow:0 2px 5px rgba(0,0,0,.95);
+}
+
+.hero-divider{
+  width:36px;
+  height:2px;
+  margin:12px auto 10px;
+  background:rgba(255,255,255,.8);
+}
+
+.hero-business{
+  margin:0;
+  color:#fff;
+  font-size:clamp(11px,3.35vw,20px);
+  font-weight:700;
+  line-height:1.85;
+  letter-spacing:-.35px;
+  text-shadow:0 1px 4px #000;
+}
+
+.hero-business span{
+  display:block;
 }
 
 .quote-button{
@@ -236,7 +257,7 @@ summary:focus-visible{
 }
 
 .article{
-  padding:19px 17px 27px;
+  padding:12px 17px 27px;
 }
 
 .article h2{
@@ -417,8 +438,12 @@ summary:focus-visible{
 
 @media(min-width:600px){
   .hero-text{
-    top:11%;
+    top:10%;
     padding:0 24px;
+  }
+
+  .hero-divider{
+    margin:18px auto 14px;
   }
 
   .article,.faq{
@@ -437,17 +462,28 @@ summary:focus-visible{
 
 @media(max-width:360px){
   .hero-text{
-    top:8%;
+    top:7%;
     padding:0 9px;
   }
 
   .hero h1{
-    font-size:21px;
+    font-size:20px;
     letter-spacing:-.9px;
+  }
+
+  .hero-business{
+    font-size:11px;
+    letter-spacing:-.45px;
+    line-height:1.8;
+  }
+
+  .hero-divider{
+    margin:9px auto 8px;
   }
 }
 </style>
 </head>
+
 <body>
 
 <div class="page">
@@ -470,6 +506,14 @@ decoding="async">
 <div class="hero-text">
 
 <h1>대구 식당 폐업 중고주방기기 중고주방용품 홀중고비품 TH중고주방 일괄매입 전문업체입니다.</h1>
+
+<div class="hero-divider" aria-hidden="true"></div>
+
+<p class="hero-business">
+<span>한식당 · 중식당 · 일식당 · 고깃집</span>
+<span>분식점 · 돈가스 · 국밥 · 면요리 전문점</span>
+<span>뷔페 · 대형음식점 · 프랜차이즈</span>
+</p>
 
 </div>
 
@@ -770,6 +814,7 @@ TH중고주방나라는 대구 중고주방기기와 중고주방용품, 홀중�
 </p>
 
 </article>
+
 <section class="faq" aria-labelledby="faq-title">
 
 <h2 id="faq-title">자주 묻는 질문 Q&A</h2>
@@ -908,9 +953,3 @@ kimsuyoung0118@naver.com
 
 </body>
 </html>
-
-
-
-  
-
-  
