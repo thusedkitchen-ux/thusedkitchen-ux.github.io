@@ -21,7 +21,7 @@
 <meta property="og:image" content="https://thusedkitchen-ux.github.io/file_000000007e2c9211b79021fad44a3985.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="1536">
-<meta property="og:image:alt" content="대구 식당 폐업 중고주방기기 주방용품 일괄매입 및 반출 작업현장 연출 이미지">
+<meta property="og:image:alt" content="대구 음식점 중고주방기기 및 주방용품 반출 작업현장 연출 이미지">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="대구 식당 폐업 중고주방기기 중고주방용품 홀중고비품 TH중고주방 일괄매입 전문업체입니다.">
@@ -159,12 +159,13 @@ summary:focus-visible{
 }
 
 .hero{
-  padding:10px 0 4px;
+  padding:10px 0 3px;
 }
 
 .hero-photo{
   position:relative;
   isolation:isolate;
+  container-type:inline-size;
   width:94%;
   margin:0 auto;
   overflow:hidden;
@@ -187,62 +188,115 @@ summary:focus-visible{
   z-index:1;
   background:linear-gradient(
     to bottom,
-    rgba(0,0,0,.38) 0%,
-    rgba(0,0,0,.79) 12%,
-    rgba(0,0,0,.75) 36%,
-    rgba(0,0,0,.55) 49%,
-    rgba(0,0,0,.20) 62%,
-    transparent 75%
+    rgba(0,0,0,.67) 0%,
+    rgba(0,0,0,.78) 15%,
+    rgba(0,0,0,.65) 34%,
+    rgba(0,0,0,.38) 48%,
+    rgba(0,0,0,.12) 63%,
+    rgba(0,0,0,.42) 76%,
+    rgba(0,0,0,.83) 100%
   );
   pointer-events:none;
 }
 
 .hero-text{
   position:absolute;
-  top:8%;
-  left:0;
-  right:0;
+  inset:0;
   z-index:2;
-  padding:0 12px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  padding:7% 3.5% 5%;
   text-align:center;
+  color:#fff;
+}
+
+.hero-top{
+  width:100%;
 }
 
 .hero h1{
   margin:0;
   color:#fff;
-  font-size:clamp(21px,6.1vw,38px);
+  font-size:clamp(19px,6vw,40px);
+  font-size:clamp(17px,6.4cqw,40px);
   font-weight:900;
-  line-height:1.45;
-  letter-spacing:-.8px;
+  line-height:1.48;
+  letter-spacing:-.7px;
   text-shadow:0 2px 5px rgba(0,0,0,.95);
 }
 
 .hero-divider{
-  width:36px;
+  width:42px;
   height:2px;
-  margin:12px auto 10px;
-  background:rgba(255,255,255,.8);
+  margin:4% auto 3%;
+  background:rgba(255,255,255,.85);
 }
 
 .hero-business{
   margin:0;
   color:#fff;
-  font-size:clamp(11px,3.35vw,20px);
-  font-weight:700;
+  font-size:clamp(12px,4vw,26px);
+  font-size:clamp(11px,4.25cqw,26px);
+  font-weight:800;
   line-height:1.85;
-  letter-spacing:-.35px;
-  text-shadow:0 1px 4px #000;
+  letter-spacing:-.45px;
+  text-shadow:0 2px 5px #000;
 }
 
 .hero-business span{
   display:block;
 }
 
+.hero-bottom{
+  width:100%;
+  margin-top:auto;
+  padding-top:3%;
+  color:#fff;
+  text-align:center;
+}
+
+.hero-bottom-title{
+  display:block;
+  margin:0 0 2%;
+  font-size:clamp(18px,5.5vw,36px);
+  font-size:clamp(16px,5.9cqw,36px);
+  font-weight:900;
+  line-height:1.5;
+  letter-spacing:-.6px;
+  text-shadow:0 2px 5px #000;
+}
+
+.hero-bottom-products{
+  margin:0;
+  font-size:clamp(12px,4vw,26px);
+  font-size:clamp(11px,4.3cqw,26px);
+  font-weight:800;
+  line-height:1.85;
+  letter-spacing:-.4px;
+  text-shadow:0 2px 5px #000;
+}
+
+.hero-bottom-products span{
+  display:block;
+}
+
+.hero-bottom-service{
+  margin:3% 0 0;
+  color:#fff;
+  font-size:clamp(15px,4.7vw,30px);
+  font-size:clamp(13px,4.9cqw,30px);
+  font-weight:900;
+  line-height:1.6;
+  text-shadow:0 2px 5px #000;
+}
+
 .quote-button{
   display:block;
   width:94%;
-  margin:9px auto 0;
-  padding:16px 8px;
+  margin:8px auto 0;
+  padding:15px 8px;
   background:var(--button);
   color:#fff;
   border-radius:5px;
@@ -251,7 +305,7 @@ summary:focus-visible{
 
 .quote-title{
   display:block;
-  font-size:21px;
+  font-size:clamp(21px,6vw,30px);
   font-weight:900;
   line-height:1.45;
 }
@@ -437,15 +491,6 @@ summary:focus-visible{
 }
 
 @media(min-width:600px){
-  .hero-text{
-    top:10%;
-    padding:0 24px;
-  }
-
-  .hero-divider{
-    margin:18px auto 14px;
-  }
-
   .article,.faq{
     padding-left:28px;
     padding-right:28px;
@@ -455,30 +500,32 @@ summary:focus-visible{
     font-size:16px;
   }
 
-  .quote-title{
-    font-size:23px;
+  .article h2{
+    font-size:24px;
+  }
+
+  .article h3{
+    font-size:20px;
   }
 }
 
 @media(max-width:360px){
   .hero-text{
-    top:7%;
-    padding:0 9px;
+    padding:6% 3% 4.5%;
   }
 
   .hero h1{
-    font-size:20px;
-    letter-spacing:-.9px;
+    letter-spacing:-.8px;
   }
 
-  .hero-business{
-    font-size:11px;
-    letter-spacing:-.45px;
-    line-height:1.8;
+  .hero-business,
+  .hero-bottom-products{
+    letter-spacing:-.55px;
   }
 
-  .hero-divider{
-    margin:9px auto 8px;
+  .article{
+    padding-left:14px;
+    padding-right:14px;
   }
 }
 </style>
@@ -505,6 +552,8 @@ decoding="async">
 
 <div class="hero-text">
 
+<div class="hero-top">
+
 <h1>대구 식당 폐업 중고주방기기 중고주방용품 홀중고비품 TH중고주방 일괄매입 전문업체입니다.</h1>
 
 <div class="hero-divider" aria-hidden="true"></div>
@@ -514,6 +563,25 @@ decoding="async">
 <span>분식점 · 돈가스 · 국밥 · 면요리 전문점</span>
 <span>뷔페 · 대형음식점 · 프랜차이즈</span>
 </p>
+
+</div>
+
+<div class="hero-bottom">
+
+<p class="hero-bottom-title">
+업소용 주방장비 일괄매입
+</p>
+
+<p class="hero-bottom-products">
+<span>냉장냉동고 · 식기세척기 · 조리장비</span>
+<span>주방기구 · 주방용품 · 홀 테이블 의자</span>
+</p>
+
+<p class="hero-bottom-service">
+무료 사진견적 · 방문견적 상담
+</p>
+
+</div>
 
 </div>
 
